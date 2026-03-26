@@ -1,0 +1,2 @@
+ok Botão Reservar - transformar em check-in/check-out, visando o envio de informações como (Nome, CPF e data de aniversário)
+   adicionar uma opção de envio de fotos para check-out
